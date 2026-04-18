@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: market-scan-lite
+    runtime: docker
+    plan: free
+    envVars:
+      - key: BRAVE_API_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
